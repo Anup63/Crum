@@ -1,0 +1,228 @@
+.employee-statistics {
+
+    min-height: 100vh;
+    padding: 40px;
+    background: linear-gradient(135deg, #eef4ff 0%, #f7fbff 100%);
+    font-family: "Segoe UI", sans-serif;
+
+    h1 {
+
+        text-align: center;
+        color: #234ea5;
+        font-size: 40px;
+        margin-bottom: 35px;
+        font-weight: 700;
+
+    }
+
+}
+
+.employee-selector {
+
+    width: 420px;
+    margin: auto;
+    margin-bottom: 40px;
+
+    label {
+
+        display: block;
+        margin-bottom: 10px;
+        font-size: 18px;
+        font-weight: 600;
+        color: #444;
+
+    }
+
+    select {
+
+        width: 100%;
+        padding: 14px 18px;
+        font-size: 16px;
+        border-radius: 12px;
+        border: 2px solid #dce6ff;
+        background: white;
+        cursor: pointer;
+        transition: .3s;
+        box-shadow: 0 8px 18px rgba(0,0,0,.08);
+
+    }
+
+    select:hover{
+
+        border-color:#3b82f6;
+
+    }
+
+    select:focus{
+
+        outline:none;
+        border-color:#2563eb;
+        box-shadow:0 0 15px rgba(37,99,235,.25);
+
+    }
+
+}
+
+.stats-grid{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:28px;
+
+}
+
+.stat-card{
+
+    background:rgba(255,255,255,.95);
+    backdrop-filter:blur(10px);
+    border-radius:18px;
+    padding:28px;
+    text-align:center;
+    transition:.35s;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(37,99,235,.18);
+
+}
+
+.card-header{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:12px;
+    margin-bottom:20px;
+
+    span{
+
+        font-size:18px;
+        font-weight:600;
+        color:#555;
+
+    }
+
+}
+
+.card-icon{
+
+    font-size:36px !important;
+
+}
+
+.stat-card h1{
+
+    margin:0;
+    font-size:48px;
+    font-weight:bold;
+    color:#1f2937;
+
+}
+
+/* ===== Different Card Colors ===== */
+
+.total-card{
+
+    border-top:6px solid #2563eb;
+
+    .card-icon{
+
+        color:#2563eb;
+
+    }
+
+}
+
+.pending-card{
+
+    border-top:6px solid #f59e0b;
+
+    .card-icon{
+
+        color:#f59e0b;
+
+    }
+
+}
+
+.progress-card{
+
+    border-top:6px solid #8b5cf6;
+
+    .card-icon{
+
+        color:#8b5cf6;
+
+    }
+
+}
+
+.completed-card{
+
+    border-top:6px solid #10b981;
+
+    .card-icon{
+
+        color:#10b981;
+
+    }
+
+}
+
+.rate-card{
+
+    border-top:6px solid #ef4444;
+
+    .card-icon{
+
+        color:#ef4444;
+
+    }
+
+}
+
+.time-card{
+
+    border-top:6px solid #06b6d4;
+
+    .card-icon{
+
+        color:#06b6d4;
+
+    }
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.employee-statistics{
+
+padding:20px;
+
+}
+
+.employee-selector{
+
+width:100%;
+
+}
+
+.stats-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.stat-card h1{
+
+font-size:38px;
+
+}
+
+}

@@ -1,0 +1,39 @@
+.user-dashboard{
+    min-height:100vh;
+    background:#eef2ff;
+    padding:40px;
+    font-family:Arial;
+}
+
+.user-dashboard h1{
+    color:#2563eb;
+}
+
+.user-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+    margin-top:30px;
+}
+
+.user-card{
+    background:white;
+    border-radius:10px;
+    padding:35px;
+    box-shadow:0 5px 12px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.user-card button{
+    width:180px;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#2563eb;
+    color:white;
+}
+
+.logout{
+    background:#dc2626 !important;
+}

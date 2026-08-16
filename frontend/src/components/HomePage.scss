@@ -1,0 +1,110 @@
+.MainContainer {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(
+    135deg,
+    #667eea 0%,
+    #764ba2 100%
+  );
+  padding: 20px;
+
+  .SubContainer {
+    width: 700px;
+    max-width: 95%;
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.2);
+
+    .Box1 {
+      padding: 30px;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+
+      .InputField,
+      .FlexField {
+        width: 100%;
+      }
+
+      .FlexButton {
+        display: flex;
+        justify-content: center;
+        margin-top: 10px;
+
+        button {
+          width: 220px;
+          height: 50px;
+          border-radius: 12px;
+          font-size: 16px;
+          font-weight: 600;
+          text-transform: none;
+          box-shadow: 0px 6px 15px rgba(118, 75, 162, 0.3);
+          transition: all 0.3s ease;
+
+          &:hover {
+            transform: translateY(-3px);
+          }
+        }
+      }
+    }
+
+    .Box2 {
+      background: #f8f9ff;
+      padding: 25px;
+      border-top: 1px solid #e0e0e0;
+      min-height: 250px;
+
+      h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+        font-size: 24px;
+        font-weight: 700;
+      }
+
+      .data-flex {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: #ffffff;
+        margin-bottom: 12px;
+        padding: 15px 20px;
+        border-radius: 12px;
+        box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.08);
+        transition: all 0.3s ease;
+
+        &:hover {
+          transform: translateY(-2px);
+          box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        .UserId {
+          font-weight: 700;
+          color: #764ba2;
+        }
+
+        .UserName {
+          font-weight: 600;
+          color: #333;
+        }
+
+        .Age {
+          font-weight: 600;
+          color: #2196f3;
+        }
+      }
+
+      p {
+        text-align: center;
+        color: #888;
+        font-size: 18px;
+        margin-top: 40px;
+      }
+    }
+  }
+}

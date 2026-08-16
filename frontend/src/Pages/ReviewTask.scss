@@ -1,0 +1,74 @@
+.review-task {
+    width: 500px;
+    margin: 50px auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.review-task h2 {
+    text-align: center;
+    color: #1976d2;
+    margin-bottom: 10px;
+}
+
+.review-task p {
+    text-align: center;
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.review-task label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.review-task select,
+.review-task textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    font-size: 15px;
+    margin-bottom: 20px;
+    outline: none;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+.review-task select:focus,
+.review-task textarea:focus {
+    border-color: #1976d2;
+    box-shadow: 0 0 5px rgba(25, 118, 210, 0.3);
+}
+
+.review-task textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.review-task button {
+    width: 100%;
+    padding: 12px;
+    background: #ff9800;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.review-task button:hover {
+    background: #f57c00;
+    transform: translateY(-2px);
+}
+
+.review-task button:active {
+    transform: scale(0.98);
+}
